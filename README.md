@@ -1,8 +1,8 @@
 # Abstract Atlas — AI-56 Research Abstract Topic Classifier
 
-**Student:** [Add your name]  
-**Course / Batch:** [Add your course and batch]  
-**GitHub username:** [Add your username]
+**Student:** Koushik S  
+**Course / Batch:** B.E CSE
+**GitHub username:** KoushikSivakumar
 
 ## Project summary
 
@@ -155,7 +155,7 @@ Add genuine screenshots captured from the running app after you test it. Suggest
 - [x] No secret included
 - [x] Tests use mocked Groq responses
 - [x] Install dependencies in `.venv`, run tests, and verify Streamlit's local health endpoint on this computer
-- [ ] Add and verify a personal Groq key for real inference
+- [x] Add and verify a personal Groq key for real inference
 - [ ] Run and record ten live model-vs-human judgments
 - [ ] Fill portfolio identity and reflection details
 - [ ] Create GitHub repository and push
